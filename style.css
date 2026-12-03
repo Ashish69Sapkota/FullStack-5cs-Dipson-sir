@@ -1,0 +1,117 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f6f8;
+  color: #222222;
+}
+
+header {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+ /*style nav withflex box*/
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: #3b82f6;
+}
+
+/*grid part for rows and colum*/
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+main section {
+  grid-column: 1;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+aside {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  background-color: #e0e7ff;
+  padding: 20px;
+  border-radius: 8px;
+  align-self: start;
+}
+
+/*course cards with flex box*/
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.cards article {
+  flex: 1 1 180px;
+  background-color: #f4f6f8;
+  border: 1px solid #d1d5db;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.cards article:hover {
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+.cards h3 {
+  margin-top: 0;
+  color: #1e3a8a;
+}
+
+
+footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+footer h2 {
+  margin-top: 0;
+}
+video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+  border-radius: 8px;
+  background-color: black;
+}
+
+audio {
+  display: block;
+  width: 100%;
+}
